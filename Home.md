@@ -20,7 +20,7 @@ https://www.casio-education.fr/actualites/comment-installer-la-derniere-mise-a-j
 ![image](https://user-images.githubusercontent.com/84912528/119849257-c4f78280-bf0c-11eb-8c42-07582e6381b6.png)
 
 <br/><br/>2.Rendez vous sur le PC, télécharger le programme.py
-
+![image](https://user-images.githubusercontent.com/84912528/119854174-24f02800-bf11-11eb-8d5b-2ce6cca023ba.png)
 
 <br/><br/>3.Ouvrir avec 7zip ou Winrar : https://www.win-rar.com/
 
